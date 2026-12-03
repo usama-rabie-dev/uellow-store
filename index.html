@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>يلو دوت كوم</title>
+<meta name="description" content="متجر إلكتروني كويتي: أحدث الأجهزة والإكسسوارات والعطور بأسعار مناسبة. شحن مجاني للطلبات فوق 10 د.ك.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--m:#d99a00;--m2:#ad7b00;--s:#1b1b1b;--s2:#131313;--pink:#fbf4e5;--cream:#fbf7f4;--ink:#151515}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Tajawal',system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:auto;padding:0 20px}
+header.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid #eadfdc}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:10px;font-family:'Reem Kufi',serif;font-size:21px;color:var(--m);line-height:1.1}
+.brand img{width:48px;height:48px;border-radius:50%;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.brand small{display:block;font-family:'Tajawal';font-size:11px;color:#6b7a84}
+.top nav{display:flex;gap:10px;align-items:center}
+.ic{display:inline-flex;width:38px;height:38px;border-radius:50%;border:1px solid var(--s);align-items:center;justify-content:center;color:var(--s);transition:.2s}
+.ic:hover{background:var(--s);color:#fff}
+.ic svg{width:18px;height:18px;fill:currentColor}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 26px;border-radius:40px;font-weight:700;font-size:16px;border:1.5px solid var(--m);transition:.2s;cursor:pointer;font-family:inherit}
+.btn.gold{background:linear-gradient(135deg,var(--m),var(--m2));color:#fff;border:0;box-shadow:0 8px 22px rgba(156,35,54,.28)}
+.btn.gold:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--m)}
+.btn.ghost:hover{background:var(--pink)}
+.btn svg{width:18px;height:18px;fill:currentColor}
+.hero{position:relative;overflow:hidden;background:radial-gradient(800px 420px at 85% -10%,var(--pink) 0,transparent 60%),radial-gradient(600px 360px at 0% 100%,#e9eef1 0,transparent 60%),#fff;padding:56px 0 56px;text-align:center}
+.hero:before{content:"";position:absolute;inset:0;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cpath d='M40 4l10 26 26 10-26 10-10 26-10-26L4 40l26-10z' fill='none' stroke='%232b3f4e' stroke-width='1.2'/%3E%3C/svg%3E")}
+.hero .wrap{position:relative}
+.hero .logo{width:min(230px,54vw);height:auto;border-radius:50%;box-shadow:0 20px 50px rgba(43,63,78,.28),0 0 0 8px #fff,0 0 0 9px #eadfdc;margin-bottom:26px}
+.eyebrow{color:var(--m);letter-spacing:2px;font-size:14px;margin-bottom:6px;font-weight:700}
+.hero h1{font-family:'Reem Kufi',serif;font-size:clamp(38px,7vw,70px);line-height:1.2;color:var(--s);margin-bottom:12px}
+.hero h1 em{font-style:normal;color:var(--m)}
+.hero p.lead{max-width:640px;margin:0 auto 26px;font-size:clamp(16px,2.4vw,20px);color:#44525c}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.badge{padding:8px 16px;border:1px solid #e6d3d6;border-radius:30px;font-size:14px;color:var(--s);background:#fff}
+section{padding:56px 0}
+.sec-h{text-align:center;margin-bottom:28px}
+.sec-h h2{font-family:'Reem Kufi',serif;font-size:clamp(28px,5vw,40px);color:var(--m)}
+.sec-h .line{width:90px;height:3px;margin:8px auto 0;border-radius:3px;background:linear-gradient(90deg,var(--s),var(--m))}
+.tools{display:flex;flex-direction:column;gap:14px;align-items:center;margin-bottom:28px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.chip{padding:9px 20px;border-radius:30px;border:1.5px solid var(--s);background:#fff;color:var(--s);font:500 15px 'Tajawal';cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--m);color:var(--m)}
+.chip.on{background:var(--m);color:#fff;border-color:var(--m);font-weight:700}
+.chip span{opacity:.7;font-size:12px;margin-right:4px}
+.search{width:min(420px,100%);padding:12px 18px;border-radius:30px;border:1.5px solid #d9cfcf;background:#fff;color:var(--ink);font:400 16px 'Tajawal';outline:none}
+.search:focus{border-color:var(--m)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px}
+.card{background:#fff;border:1px solid #eadfdc;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:.25s;box-shadow:0 4px 16px rgba(43,63,78,.06)}
+.card:hover{transform:translateY(-5px);border-color:var(--m);box-shadow:0 18px 38px rgba(43,63,78,.16)}
+.ph{position:relative;aspect-ratio:4/5;overflow:hidden;cursor:zoom-in;background:#efe9e7}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .ph img{transform:scale(1.05)}
+.tag{position:absolute;top:12px;right:12px;background:rgba(255,255,255,.92);color:var(--s);padding:3px 12px;border-radius:20px;font-size:12px;font-weight:500}
+.offer{position:absolute;top:12px;left:12px;background:var(--m);color:#fff;padding:3px 12px;border-radius:20px;font-size:12px;font-weight:700}
+.info{padding:16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.info h3{font-size:18px;font-weight:700;color:var(--s);line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.8em}
+.info p{font-size:14px;color:#5b6a74;flex:1;min-height:1.6em}
+.row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding-top:8px;min-height:50px;flex-wrap:nowrap}.row .price{white-space:nowrap;line-height:1.2}.row .price small{display:inline-block;white-space:normal;line-height:1.25}.ask{flex-shrink:0;white-space:nowrap}
+.price{color:var(--m);font-weight:800;font-size:18px}
+.price small{font-weight:400;color:#7b8790;font-size:12px}
+.ask{display:inline-flex;align-items:center;gap:6px;background:#1fa855;color:#fff;padding:8px 16px;border-radius:24px;font-weight:700;font-size:14px}
+.ask:hover{background:#18c25f}
+.ask svg{width:16px;height:16px;fill:currentColor}
+.empty{text-align:center;color:#5b6a74;padding:40px;display:none}
+.alt{background:#fff;border-top:1px solid #eadfdc;border-bottom:1px solid #eadfdc}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.step{padding:26px;border:1px solid #eadfdc;border-radius:18px;background:var(--cream);text-align:center}
+.step b{display:block;font-family:'Reem Kufi';font-size:34px;color:var(--m)}
+.step h3{margin:4px 0;color:var(--s)}
+.step p{font-size:15px;color:#5b6a74}
+.contact{text-align:center;background:linear-gradient(180deg,var(--s),var(--s2));color:#fff}
+.contact .sec-h h2{color:#fff}
+.contact .sec-h .line{background:linear-gradient(90deg,transparent,#fff,transparent)}
+.contact .num{font-size:28px;font-weight:800;color:#fff;direction:ltr;display:inline-block;margin:6px 0 20px}
+.contact .btn.ghost{color:#fff;border-color:#fff}
+.contact .btn.ghost:hover{background:rgba(255,255,255,.14)}
+footer{padding:22px 0;text-align:center;font-size:13px;color:#9db0bc;background:var(--s2)}
+.fab{position:fixed;bottom:18px;left:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#1fa855;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.fab svg{width:30px;height:30px;fill:#fff}
+.lb{position:fixed;inset:0;background:rgba(30,47,59,.95);z-index:50;display:none;align-items:center;justify-content:center;padding:16px}
+.lb.on{display:flex}
+.lb-in{max-width:520px;width:100%;text-align:center;color:#fff}
+.lb img{max-height:68vh;max-width:100%;border-radius:14px;border:3px solid #fff}
+.lb h3{margin:12px 0 2px;font-size:20px}
+.lb .price{margin-bottom:10px;display:block;color:#ffc9d0}
+.lb button.x,.lb button.nav{position:absolute;background:rgba(255,255,255,.15);color:#fff;border:0;width:46px;height:46px;border-radius:50%;font-size:24px;cursor:pointer}
+.lb .x{top:16px;right:16px}.lb .nav{top:50%;transform:translateY(-50%)}
+.lb .prev{right:12px}.lb .next{left:12px}
+@media(max-width:560px){.grid{grid-template-columns:repeat(2,1fr);gap:12px}.info{padding:11px}.info h3{font-size:15px;min-height:2.8em}.info p{display:none}.ask{padding:7px 12px;font-size:13px}.price{font-size:15px}.top nav .btn{display:none}.hero{padding:36px 0 44px}.brand{font-size:18px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#"><img id="lg2" alt="يلو دوت كوم"><span>يلو دوت كوم<small>Uellow.com</small></span></a>
+  <nav>
+    <a class="ic" id="igT" target="_blank" rel="noopener" aria-label="انستجرام"><svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 100 10 5 5 0 000-10zm0 8.2A3.2 3.2 0 1112 8.8a3.2 3.2 0 010 6.4zM17.3 5.5a1.2 1.2 0 100 2.4 1.2 1.2 0 000-2.4zM7.6 2h8.8A5.6 5.6 0 0122 7.6v8.8a5.6 5.6 0 01-5.6 5.6H7.6A5.6 5.6 0 012 16.4V7.6A5.6 5.6 0 017.6 2zm0 1.8A3.8 3.8 0 003.8 7.6v8.8a3.8 3.8 0 003.8 3.8h8.8a3.8 3.8 0 003.8-3.8V7.6a3.8 3.8 0 00-3.8-3.8z"/></svg></a>
+    <a class="ic" id="ttT" target="_blank" rel="noopener" aria-label="تيك توك"><svg viewBox="0 0 24 24"><path d="M16.6 2h-3.2v13.2a2.9 2.9 0 11-2.9-2.9c.3 0 .6 0 .8.1V9a6.1 6.1 0 105.3 6V8.6a7.6 7.6 0 004.4 1.4V6.8a4.4 4.4 0 01-4.4-4.8z"/></svg></a>
+    <a class="btn gold" id="waT" target="_blank" rel="noopener">اطلب واتساب</a>
+  </nav>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <img class="logo" id="lg1" alt="يلو دوت كوم">
+  <div class="eyebrow">موبايلات · ساعات · عطور · أجهزة منزلية</div>
+  <h1>يلو <em>دوت كوم</em></h1>
+  <p class="lead">متجر إلكتروني كويتي: أحدث الأجهزة والإكسسوارات والعطور بأسعار مناسبة. شحن مجاني للطلبات فوق 10 د.ك.</p>
+  <div class="cta">
+    <a class="btn gold" href="#shop">تصفح المنتجات</a>
+    <a class="btn ghost" id="waH" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.4 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.7 1.1 1.5 1.8 1 .9 1.8 1.2 2.1 1.3.3.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.8-.1 1.3z"/></svg>تواصل معنا</a>
+  </div>
+  <div class="badges"><span class="badge">متجر كويتي</span><span class="badge">شحن مجاني فوق 10 د.ك</span><span class="badge">نقاط مكافآت مع كل طلب</span></div>
+</div></section>
+
+<section id="shop"><div class="wrap">
+  <div class="sec-h"><h2>المتجر</h2><div class="line"></div></div>
+  <div class="tools">
+    <div class="chips" id="chips"></div>
+    <input class="search" id="q" type="search" placeholder="ابحث عن منتج...">
+  </div>
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty">ما لقينا منتجات بهذا البحث. كلمنا واتساب ونوفر لك طلبك.</div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <div class="sec-h"><h2>كيف تطلب</h2><div class="line"></div></div>
+  <div class="steps">
+    <div class="step"><b>١</b><h3>اختر المنتج</h3><p>تصفح الأقسام واختر ما يناسبك.</p></div>
+    <div class="step"><b>٢</b><h3>اضغط اطلب</h3><p>تفتح لك المحادثة على واتساب برسالة جاهزة.</p></div>
+    <div class="step"><b>٣</b><h3>نؤكد ونرسل</h3><p>نؤكد الطلب والسعر ونشحنه أو نوصله لك.</p></div>
+  </div>
+</div></section>
+
+<section class="contact"><div class="wrap">
+  <div class="sec-h"><h2>تواصل معنا</h2><div class="line"></div></div>
+  <div class="num">+965 9717 0939</div><br>
+  <div class="cta">
+    <a class="btn gold" id="waC" target="_blank" rel="noopener">واتساب</a>
+    <a class="btn ghost" id="igC" target="_blank" rel="noopener">انستجرام</a>
+    <a class="btn ghost" id="ttC" target="_blank" rel="noopener">تيك توك</a>
+  </div>
+</div></section>
+<footer>© يلو دوت كوم · نموذج مبدئي · تصميم م. أسامة ربيع</footer>
+
+<a class="fab" id="fab" target="_blank" rel="noopener" aria-label="واتساب"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.4 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.7 1.1 1.5 1.8 1 .9 1.8 1.2 2.1 1.3.3.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.8-.1 1.3z"/></svg></a>
+
+<div class="lb" id="lb"><button class="x" id="lx">×</button><button class="nav prev" id="lp">›</button><button class="nav next" id="ln">‹</button>
+  <div class="lb-in"><img id="li" alt=""><h3 id="lt"></h3><span class="price" id="lpr"></span><a class="btn gold" id="lw" target="_blank" rel="noopener">اطلب هذا المنتج</a></div></div>
+
+<script src="logo.js"></script>
+<script src="p1.js"></script>
+<script src="p2.js"></script>
+<script src="p3.js"></script>
+<script src="p4.js"></script>
+<script src="p5.js"></script>
+<script src="p6.js"></script>
+<script src="p7.js"></script>
+<script src="p8.js"></script>
+<script src="p9.js"></script>
+<script src="p10.js"></script>
+<script src="p11.js"></script>
+<script>
+document.getElementById("lg1").src=IM.logo;document.getElementById("lg2").src=IM.logo;
+const WA="96597170939",IG="https://www.instagram.com/uellow.kw/",TT="https://www.tiktok.com/@uellow.com";
+const wa=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
+const P=[{"i": "p1", "n": "HONOR X7e Plus 5G 6GB/128GB - Meteor Silver", "c": "هواتف", "p": "74.9", "d": ""}, {"i": "p2", "n": "HONOR Pad X8b 11\" 8GB/128GB WiFi - Space Gray", "c": "هواتف", "p": "59.9", "d": ""}, {"i": "p3", "n": "Casio EDIFICE ERA-130D-3ADF", "c": "ساعات", "p": "60", "d": ""}, {"i": "p4", "n": "Zam Zam ROYAL MUSK", "c": "عطور", "p": "12.75", "d": ""}, {"i": "p5", "n": "Zam Zam ALIZAY POUR FEMME", "c": "عطور", "p": "11.1", "d": ""}, {"i": "p6", "n": "Porodo North Pole Ice Smoothie Maker with 3 Ice Textures", "c": "المنزل", "p": "42.25", "d": ""}, {"i": "p7", "n": "Sayona Garment Steamer IR-2469", "c": "المنزل", "p": "6.9", "d": "", "o": 1}, {"i": "p8", "n": "HOCO Vistoso Wired Gaming Keyboard with RGB Backlight", "c": "لابتوب وكمبيوتر", "p": "4.9", "d": ""}, {"i": "p9", "n": "Oscoo Micro SD Card U3 High Performance 128GB", "c": "لابتوب وكمبيوتر", "p": "5.5", "d": ""}, {"i": "p10", "n": "Anker SoundCore AeroClip 2 Clip-On Earbuds Black", "c": "إكسسوارات الموبايل", "p": "46.9", "d": ""}, {"i": "p11", "n": "CALUS Solar560 50000mAh Solar Power Bank", "c": "إكسسوارات الموبايل", "p": "8.9", "d": ""}];
+let cat="الكل",q="",cur=[],idx=0;
+const $=s=>document.querySelector(s);
+[["#igT","#igC",IG],["#ttT","#ttC",TT]].forEach(g=>g.slice(0,2).forEach(s=>{const e=$(s);if(!e)return;if(g[2]==="#"||!g[2]){e.style.display="none"}else e.href=g[2]}));
+["#waT","#waH","#waC","#fab"].forEach(s=>$(s).href=wa("أهلاً يلو، حابب أستفسر عن منتجاتكم"));
+const WAI='<svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.4 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.7 1.1 1.5 1.8 1 .9 1.8 1.2 2.1 1.3.3.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.8-.1 1.3z"/></svg>';
+const cats=["الكل",...new Set(P.map(x=>x.c))];
+function chips(){$("#chips").innerHTML=cats.map(c=>{const n=c=="الكل"?P.length:P.filter(x=>x.c==c).length;return `<button class="chip ${c==cat?'on':''}" data-c="${c}">${c}<span>${n}</span></button>`}).join("")}
+function msg(x){return `أبغى أطلب: ${x.n}`+(x.p?` (${x.p} د.ك)`:"")}
+function render(){
+  cur=P.filter(x=>(cat=="الكل"||x.c==cat)&&(!q||(x.n+x.c+x.d).includes(q)));
+  $("#grid").innerHTML=cur.map((x,k)=>`<article class="card"><div class="ph" data-k="${k}"><img loading="lazy" src="${IM[x.i]}" alt="${x.n}"><span class="tag">${x.c}</span>${x.o?'<span class="offer">عرض خاص</span>':''}</div><div class="info"><h3>${x.n}</h3><p>${x.d}</p><div class="row"><span class="price">${x.p?x.p+' <small>د.ك</small>':'<small>السعر عند الطلب</small>'}</span><a class="ask" target="_blank" rel="noopener" href="${wa(msg(x))}">${WAI}اطلب</a></div></div></article>`).join("");
+  $("#empty").style.display=cur.length?"none":"block";
+}
+function show(k){idx=(k+cur.length)%cur.length;const x=cur[idx];$("#li").src=IM[x.i];$("#li").alt=x.n;$("#lt").textContent=x.n;$("#lpr").textContent=x.p?x.p+" د.ك":"السعر عند الطلب";$("#lw").href=wa(msg(x));$("#lb").classList.add("on")}
+$("#chips").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;cat=b.dataset.c;chips();render()};
+$("#q").oninput=e=>{q=e.target.value.trim();render()};
+$("#grid").onclick=e=>{const p=e.target.closest(".ph");if(p)show(+p.dataset.k)};
+$("#lx").onclick=()=>$("#lb").classList.remove("on");
+$("#lb").onclick=e=>{if(e.target.id=="lb")$("#lb").classList.remove("on")};
+$("#lp").onclick=()=>show(idx+1);$("#ln").onclick=()=>show(idx-1);
+document.addEventListener("keydown",e=>{if(!$("#lb").classList.contains("on"))return;if(e.key=="Escape")$("#lb").classList.remove("on");if(e.key=="ArrowLeft")show(idx-1);if(e.key=="ArrowRight")show(idx+1)});
+let sx=0;$("#lb").addEventListener("touchstart",e=>sx=e.touches[0].clientX);
+$("#lb").addEventListener("touchend",e=>{const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)show(idx+(d<0?1:-1))});
+chips();render();
+</script>
+</body></html>
